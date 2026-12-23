@@ -25,6 +25,13 @@ Follow GUIDELINES.md. Finance-specific essentials:
 - State units every time: returns as decimals or %, periodicity (daily/monthly/annual), currency (CHF by default).
 - Currency in markdown follows the GUIDELINES rule: no literal dollar signs; write `CHF 1,000` or code spans.
 
+## Personal data (module 11)
+
+`modules/11_retirement_planning/02_retirement_simulation.ipynb` reads its inputs from `profiles/<name>.toml`; `profiles/active.txt` selects the
+name (default: `example`). Everything in `profiles/` except `example.toml` is git-ignored because this repository is public. Never commit another
+profile, never copy its values or name into a notebook, script, commit message or `example.toml`, and never force-add files from that folder.
+The notebook's prose and concept sheet describe the example, so check them with no `active.txt` present. Commit notebooks only with nbstripout active: outputs show the profile's figures.
+
 ## Concept sheets
 
 Every notebook embeds a one-page concept sheet (`modules/<module>/img/<notebook stem>.png`, 1600x1000) in a

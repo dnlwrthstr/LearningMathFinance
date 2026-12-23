@@ -13,6 +13,7 @@ The rule: **no finance formula without the math behind it, and no math without a
 - [`CURRICULUM.md`](./CURRICULUM.md): the full module plan, with the math prerequisite for each notebook and the reference courses the plan is based on.
 - `modules/NN_<topic>/`: one numbered folder per module, notebooks numbered inside.
 - `data/`: downloaded market data (CSV). Large files stay local and are git-ignored.
+- `modules/11_retirement_planning/profiles/`: inputs for the retirement simulation. Copy `example.toml`, fill in your own figures and name the copy in `active.txt`; Git ignores both. Needs Python 3.11 or newer.
 - `GUIDELINES.md`: the notebook specification, shared with the other Learning* repos, plus a finance-specific section.
 
 ## Getting Started

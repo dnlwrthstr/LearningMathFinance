@@ -120,7 +120,7 @@ parameters are simplified and dated in the notebooks.
 | # | Notebook | Math link | Status |
 |---|---|---|---|
 | 01 | From a spending goal to a decision: gap, capital target, pillar 3a vs ETF, Monte Carlo, staggered withdrawals | C: `01_limits/00_limits_of_sequences`, `02_derivaties/09_higher_order_derivatives`, P: `04_sampling_and_point_estimation/05_law_of_large_numbers`, modules 00/03, 06/01, 10/03 | ◐ |
-| 02 | Retirement simulation at 60: balances at 65, pension or capital, and the earliest reasonable retirement age | P: `04_sampling_and_point_estimation/03_sample_proportion`, `02_discribing_distribution/12_quantiles`, modules 00/03, 10/03, 11/01 | ◐ |
+| 02 | Retirement simulation at 60: balances at 65, pension or capital, pension fund performance, and the earliest reasonable retirement age; inputs from a local profile file | P: `04_sampling_and_point_estimation/03_sample_proportion`, `02_discribing_distribution/12_quantiles`, modules 00/03, 10/03, 11/01 | ◐ |
 
 ---
 

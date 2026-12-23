@@ -17,3 +17,7 @@ venv/
 # Market data: keep small sample CSVs only
 data/*.parquet
 data/raw/
+
+# Personal retirement profiles stay local: only the fictional example is shared
+modules/11_retirement_planning/profiles/*
+!modules/11_retirement_planning/profiles/example.toml
