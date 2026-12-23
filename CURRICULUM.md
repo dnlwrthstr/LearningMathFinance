@@ -1,6 +1,6 @@
 # Curriculum
 
-Eleven modules, ordered so each one only needs math from the sibling repos plus earlier modules.
+Twelve modules, ordered so each one only needs math from the sibling repos plus earlier modules.
 Status: ☐ planned · ◐ in progress · ☑ done.
 
 **Prerequisite shorthand** (paths inside the sibling repos):
@@ -111,6 +111,15 @@ Status: ☐ planned · ◐ in progress · ☑ done.
 | 03 | Geometric Brownian motion and lognormal prices | P: `01_probability_distribution/10_normal_distribution` | ◐ |
 | 04 | Itô's lemma, intuitively | gap (stochastic calculus) | ◐ |
 | 05 | Black–Scholes and Monte Carlo pricing | modules 10/01–04 | ◐ |
+
+## 11 Retirement planning
+
+A capstone that applies the earlier modules to a personal decision. Fictional person; Swiss tax and pension
+parameters are simplified and dated in the notebook.
+
+| # | Notebook | Math link | Status |
+|---|---|---|---|
+| 01 | From a spending goal to a decision: gap, capital target, pillar 3a vs ETF, Monte Carlo, staggered withdrawals | C: `01_limits/00_limits_of_sequences`, `02_derivaties/09_higher_order_derivatives`, P: `04_sampling_and_point_estimation/05_law_of_large_numbers`, modules 00/03, 06/01, 10/03 | ◐ |
 
 ---
 

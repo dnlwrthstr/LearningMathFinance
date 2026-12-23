@@ -4,7 +4,7 @@ Applied companion to my math courses. Every notebook takes a concept I learned i
 [LearningProbability](https://github.com/dnlwrthstr/LearningProbability),
 [LearningLinearAlgebra](https://github.com/dnlwrthstr/LearningLinearAlgebra) or
 [LearningCalculus](https://github.com/dnlwrthstr/LearningCalculus) and shows where it does real
-work in finance: returns, risk, portfolios, factor models, pricing.
+work in finance: returns, risk, portfolios, factor models, pricing, retirement planning.
 
 The rule: **no finance formula without the math behind it, and no math without a finance use.**
 
