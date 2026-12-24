@@ -14,11 +14,13 @@ final_age = 95                  # plan until this age
 
 [savings]                       # at start_age
 pension_fund = 1_200_000
-pillar_3a = 100_000
+pillar_3a_funds = 100_000      # funds, ETFs
+pillar_3a_savings_account = 0
 
 [while_working]                 # per year
 contribution_pension_fund = 25_000
-contribution_3a = 7_373
+contribution_3a_funds = 7_373
+contribution_3a_savings_account = 0
 pension_fund_interest = 0.02    # one rate, or one per year until 65: [0.06, 0.04, 0.02, 0.02, 0.02]
 
 [pension_fund_rules]            # see the pension certificate
@@ -43,6 +45,11 @@ nominal_return = 0.035          # own investments, after fees
 volatility = 0.08
 taxable_yield = 0.015
 inflation = 0.01
+
+# pillar 3a until retirement
+return_funds_3a = 0.035          # after fees
+volatility_funds_3a = 0.08
+interest_savings_3a = 0.005     # savings account
 
 [taxes]                         # the tax tables for the city of Zuerich are in the notebook
 wealth_tax = 0.002
